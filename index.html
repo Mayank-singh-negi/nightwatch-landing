@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nightwatch — Uptime monitoring that doesn't sleep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fixed Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="pulse-dot"></span>
+        Nightwatch
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#status" class="nav-link">Status</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#docs" class="nav-link">Docs</a></li>
+      </ul>
+      <a href="#start" class="nav-cta">Start monitoring</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Checked every 30 seconds, from 6 regions</p>
+      <h1 class="hero-title">Know the moment<br>something goes quiet.</h1>
+      <p class="hero-sub">Nightwatch pings your endpoints around the clock and tells you the second one stops answering — before your users notice.</p>
+      <div class="hero-actions">
+        <a href="#start" class="btn btn-primary">Start monitoring — free</a>
+        <a href="#demo" class="btn btn-ghost">Watch a live status page</a>
+      </div>
+    </div>
+
+    <!-- Signature pulse line -->
+    <div class="pulse-wrap" aria-hidden="true">
+      <svg class="pulse-line" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path class="pulse-path" d="M0,60 L200,60 L230,20 L260,100 L290,60 L1200,60" />
+      </svg>
+    </div>
+  </header>
+
+  <!-- Stats strip -->
+  <section class="stats-strip">
+    <div class="stat">
+      <span class="stat-num">99.98<span class="stat-unit">%</span></span>
+      <span class="stat-label">avg. uptime tracked</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">30<span class="stat-unit">s</span></span>
+      <span class="stat-label">check interval</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">6</span>
+      <span class="stat-label">global regions</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">&lt;15<span class="stat-unit">s</span></span>
+      <span class="stat-label">alert latency</span>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="features">
+    <h2 class="section-title">Built for the 3am page</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <span class="feature-icon">◈</span>
+        <h3>Instant alerts</h3>
+        <p>SMS, Slack, and email the moment a check fails twice in a row — no flapping false alarms.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">◈</span>
+        <h3>Public status pages</h3>
+        <p>Give customers a live page instead of a support ticket queue when something breaks.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">◈</span>
+        <h3>Region-aware checks</h3>
+        <p>See if it's really down, or just down for one part of the world.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Status -->
+  <section id="status" class="status-section">
+    <div class="status-inner">
+      <h2 class="section-title">System Status</h2>
+      <p class="section-sub">Real-time status of all Nightwatch services and infrastructure.</p>
+
+      <div class="status-overall">
+        <span class="pulse-dot"></span>
+        <span class="status-overall-text">All systems operational</span>
+        <span class="status-updated">Last checked: just now</span>
+      </div>
+
+      <div class="status-list">
+        <div class="status-item">
+          <span class="status-name">API Servers</span>
+          <span class="status-bar-wrap"><span class="status-bar" style="width:100%"></span></span>
+          <span class="status-badge up">Operational</span>
+        </div>
+        <div class="status-item">
+          <span class="status-name">Check Engine</span>
+          <span class="status-bar-wrap"><span class="status-bar" style="width:100%"></span></span>
+          <span class="status-badge up">Operational</span>
+        </div>
+        <div class="status-item">
+          <span class="status-name">Alert Delivery</span>
+          <span class="status-bar-wrap"><span class="status-bar" style="width:98%"></span></span>
+          <span class="status-badge up">Operational</span>
+        </div>
+        <div class="status-item">
+          <span class="status-name">Status Pages</span>
+          <span class="status-bar-wrap"><span class="status-bar" style="width:100%"></span></span>
+          <span class="status-badge up">Operational</span>
+        </div>
+        <div class="status-item">
+          <span class="status-name">Dashboard</span>
+          <span class="status-bar-wrap"><span class="status-bar" style="width:100%"></span></span>
+          <span class="status-badge up">Operational</span>
+        </div>
+      </div>
+
+      <div class="status-regions">
+        <h3 class="status-regions-title">Check Regions</h3>
+        <div class="region-grid">
+          <div class="region-card"><span class="region-dot"></span><span>US East</span></div>
+          <div class="region-card"><span class="region-dot"></span><span>US West</span></div>
+          <div class="region-card"><span class="region-dot"></span><span>EU Frankfurt</span></div>
+          <div class="region-card"><span class="region-dot"></span><span>EU London</span></div>
+          <div class="region-card"><span class="region-dot"></span><span>Asia Singapore</span></div>
+          <div class="region-card"><span class="region-dot"></span><span>Asia Tokyo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="pricing-section">
+    <div class="pricing-inner">
+      <h2 class="section-title">Simple pricing</h2>
+      <p class="section-sub">No per-seat fees. No surprise charges. Just pick a plan and monitor.</p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-plan">Hobby</div>
+          <div class="pricing-price">Free</div>
+          <div class="pricing-desc">For personal projects and side experiments.</div>
+          <ul class="pricing-features">
+            <li>5 monitors</li>
+            <li>5-minute check interval</li>
+            <li>Email alerts only</li>
+            <li>7-day uptime history</li>
+            <li>1 public status page</li>
+          </ul>
+          <a href="#start" class="btn btn-ghost pricing-btn">Get started free</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most popular</div>
+          <div class="pricing-plan">Pro</div>
+          <div class="pricing-price">$19<span class="pricing-period">/mo</span></div>
+          <div class="pricing-desc">For production apps that can't afford downtime.</div>
+          <ul class="pricing-features">
+            <li>50 monitors</li>
+            <li>30-second check interval</li>
+            <li>SMS, Slack & email alerts</li>
+            <li>90-day uptime history</li>
+            <li>Unlimited status pages</li>
+            <li>6 global regions</li>
+          </ul>
+          <a href="#start" class="btn btn-primary pricing-btn">Start free trial</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-plan">Team</div>
+          <div class="pricing-price">$49<span class="pricing-period">/mo</span></div>
+          <div class="pricing-desc">For teams managing multiple services.</div>
+          <ul class="pricing-features">
+            <li>Unlimited monitors</li>
+            <li>30-second check interval</li>
+            <li>All alert channels + PagerDuty</li>
+            <li>1-year uptime history</li>
+            <li>Custom domain status pages</li>
+            <li>Team collaboration (5 seats)</li>
+            <li>API access</li>
+          </ul>
+          <a href="#start" class="btn btn-ghost pricing-btn">Start free trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Docs -->
+  <section id="docs" class="docs-section">
+    <div class="docs-inner">
+      <h2 class="section-title">Documentation</h2>
+      <p class="section-sub">Everything you need to get up and running in minutes.</p>
+
+      <div class="docs-grid">
+        <a href="#" class="doc-card">
+          <span class="doc-icon">⚡</span>
+          <h3>Quick Start</h3>
+          <p>Set up your first monitor in under two minutes. No credit card required.</p>
+          <span class="doc-link">Read guide →</span>
+        </a>
+        <a href="#" class="doc-card">
+          <span class="doc-icon">🔔</span>
+          <h3>Alert Channels</h3>
+          <p>Configure SMS, Slack, email, and webhook alerts to reach you where you work.</p>
+          <span class="doc-link">Read guide →</span>
+        </a>
+        <a href="#" class="doc-card">
+          <span class="doc-icon">📄</span>
+          <h3>Status Pages</h3>
+          <p>Create a public status page and keep your users informed during incidents.</p>
+          <span class="doc-link">Read guide →</span>
+        </a>
+        <a href="#" class="doc-card">
+          <span class="doc-icon">🌍</span>
+          <h3>Multi-Region Checks</h3>
+          <p>Understand how Nightwatch verifies outages across 6 global regions.</p>
+          <span class="doc-link">Read guide →</span>
+        </a>
+        <a href="#" class="doc-card">
+          <span class="doc-icon">🔌</span>
+          <h3>REST API</h3>
+          <p>Manage monitors and retrieve uptime data programmatically via our API.</p>
+          <span class="doc-link">Read guide →</span>
+        </a>
+        <a href="#" class="doc-card">
+          <span class="doc-icon">🔗</span>
+          <h3>Integrations</h3>
+          <p>Connect Nightwatch with PagerDuty, Datadog, and your existing stack.</p>
+          <span class="doc-link">Read guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="start" class="cta">
+    <h2>Set up your first check in under two minutes.</h2>
+    <a href="#" class="btn btn-primary">Start monitoring — free</a>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Nightwatch</span>
+    <span class="footer-status"><span class="pulse-dot small"></span> All systems operational</span>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
